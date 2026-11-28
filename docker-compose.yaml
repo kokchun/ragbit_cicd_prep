@@ -1,6 +1,7 @@
 services:
   backend:
     container_name: backend
+    platform: "linux/amd64"
     build:
       context: .
       dockerfile: dockerfiles/backend.dockerfile
@@ -11,6 +12,7 @@ services:
     image: backend:v1
   frontend:
     container_name: frontend
+    platform: "linux/amd64"
     build:
       context: .
       dockerfile: dockerfiles/frontend.dockerfile
