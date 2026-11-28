@@ -9,7 +9,7 @@ services:
       - "8000:8000"
     env_file:
       - .env
-    image: backend:v1
+    image: acrdemojxhkm2.azurecr.io/backend:latest
   frontend:
     container_name: frontend
     platform: "linux/amd64"
@@ -20,4 +20,4 @@ services:
       - "8501:8501"
     environment:
       - API_URL=http://backend:8000
-    image: frontend:v1
+    image: acrdemojxhkm2.azurecr.io/frontend:latest
